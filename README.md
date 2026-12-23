@@ -5,7 +5,7 @@
 i'm a mechanical engineering senior at georgia tech who enjoys building things and solving complex problems.
 </p>
 
-so far, that's taken me from humanoid robotics at **tesla** and robotic workcells at **amazon robotics** to human-machine interaction research at **harvard bionics**, where i've explored different ways to turn ideas into real-world solutions.
+so far, that's taken me from humanoid robotics at **tesla** and robotic workcells at **amazon robotics** to human-machine interaction research at the **harvard bionics lab**, where i've explored different ways to turn ideas into real-world solutions.
 
 i'm drawn to the intersection of engineering, product, and strategy, with interests spanning applied ai, fintech, and healthtech. i'm curious about how technology can solve meaningful problems and create better experiences for people.
 
