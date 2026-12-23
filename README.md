@@ -1,16 +1,15 @@
-## Hi there 👋
 
-<!--
-**aditiabhilash/aditiabhilash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">hi, i'm aditi 🧸</h1>
 
-Here are some ideas to get you started:
+i'm a mechanical engineering student at georgia tech, interested in product development, robotics, and applied ai.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+previously: humanoid robotics at tesla optimus, robotic workcells at amazon robotics, and human-machine interaction research at harvard bionics.
+
+currently exploring the intersection of engineering, product, and strategy.
+
+always happy to connect and talk about interesting ideas :)
+
+<p align="center">
+  ✿ <a href="https://www.aditiabhilash.com/">portfolio</a> ·
+  💌 <a href="mailto:aditiabhilash.aa@gmail.com">email</a>
+</p>
