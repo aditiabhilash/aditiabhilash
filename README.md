@@ -1,15 +1,22 @@
 
 <h1 align="center">hi, i'm aditi 🧸</h1>
 
-i'm a mechanical engineering student at georgia tech, interested in product development, robotics, and applied ai.
+<p align="center">
+i'm a mechanical engineering senior at georgia tech who enjoys building things and solving complex problems.
+</p>
 
-previously: humanoid robotics at tesla optimus, robotic workcells at amazon robotics, and human-machine interaction research at harvard bionics.
+so far, that's taken me from humanoid robotics at **tesla** and robotic workcells at **amazon robotics** to human-machine interaction research at **harvard bionics**, where i've explored different ways to turn ideas into real-world solutions.
 
-currently exploring the intersection of engineering, product, and strategy.
-
-always happy to connect and talk about interesting ideas :)
+i'm drawn to the intersection of engineering, product, and strategy, with interests spanning applied ai, fintech, and healthtech. i'm curious about how technology can solve meaningful problems and create better experiences for people.
 
 <p align="center">
-  ✿ <a href="https://www.aditiabhilash.com/">portfolio</a> ·
-  💌 <a href="mailto:aditiabhilash.aa@gmail.com">email</a>
+<i>here to build, experiment, and learn a little bit of everything :)</i>
 </p>
+
+<p align="center">
+  ✿ <a href="https://www.aditiabhilash.com/">aditiabhilash.com</a> ·
+  💌 <a href="mailto:aditiabhilash.aa@gmail.com">email</a> ·
+  ↗ <a href="YOUR_LINKEDIN_URL">linkedin</a>
+</p>
+
+---
