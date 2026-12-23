@@ -16,7 +16,7 @@ i'm drawn to the intersection of engineering, product, and strategy, with intere
 <p align="center">
   ✿ <a href="https://www.aditiabhilash.com/">aditiabhilash.com</a> ·
   💌 <a href="mailto:aditiabhilash.aa@gmail.com">email</a> ·
-  ↗ <a href="YOUR_LINKEDIN_URL">linkedin</a>
+  ↗ <a href="https://www.linkedin.com/in/aabhilash6/">linkedin</a>
 </p>
 
 ---
